@@ -415,7 +415,7 @@ a:hover{
     background-size: contain;
     background-position: bottom;
     background-repeat: no-repeat;
-    background-image: url(../images/portaritreda.png);
+    background-image: url(assets/images/portraitreda.png);
 }
 
 @media (max-width: 576px) {
